@@ -6,7 +6,7 @@
 >
   <metadata>
     <dependencies>
-      <group targetFramework="net6.0"/>
+      <group targetFramework="net10.0"/>
     </dependencies>
     <id>Cake.ArgumentBinder</id>
     <version>0.0.0</version> <!-- Set during build. -->
